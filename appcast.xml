@@ -6,17 +6,21 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.7.2</title>
-      <pubDate>Wed, 18 Nov 2026 03:45:51 +0000</pubDate>
-      <sparkle:version>16</sparkle:version>
-      <sparkle:shortVersionString>3.7.2</sparkle:shortVersionString>
+      <title>Version 3.8.0</title>
+      <pubDate>Thu, 26 Nov 2026 03:11:56 +0000</pubDate>
+      <sparkle:version>17</sparkle:version>
+      <sparkle:shortVersionString>3.8.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Class times aren't lost:** Edit term and the course editor keep a class time you set up even if you don't press Add, and existing class times can be edited (for example, switched to Online).
-- **Courses remembers which past terms you folded.**
-- **Settings opens instantly:** no more spinning wait each time you open it.
+- **Faster typing in Notes:** a keystroke in a long note takes about a fifth of the time it did, so typing no longer stutters, even while Ross is answering beside it.
+- **Ross answers to fit the question:** a short question gets a short answer, and the full explanation is kept for when you ask why or how.
+- **Ross makes PDFs from earlier answers:** say "make that a PDF", or press Make a PDF under an answer, and it becomes a document you can open, save or add to Notes, without Ross writing it all again.
+- **Bold and italic work in the Rounded font:** they turn on and off, and the format buttons light up while they're on.
+- **Notes opens on course folders:** All notes, Recent, this term's courses, other courses and No course. Search matches the whole note.
+- **Recordings from your iPhone:** with Rostrum on your iPhone, lectures you record there come to your Mac and become notes. Settings ▸ iPhone shows them, and your schedule, cards and notes go the other way for the phone to read.
+- **ChatGPT and Claude only:** the Ollama and Apple on-device engines are gone, and so is Notes' grey autocomplete that ran on Ollama. If you had picked one, Rostrum moves you to ChatGPT or Claude when you have a key for it.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.7.2/Rostrum-3.7.2.dmg" sparkle:edSignature="h7rD8BZUfUxQ6te+qVxBZVOb3XzAPjw1b/VVD7AGEwDP1aHw32q8Y1/Lgy2NLmwBpTTJWl0QfydnQP9mLgVKDQ==" length="24238280" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.8.0/Rostrum-3.8.0.dmg" sparkle:edSignature="0HxQjWTz2GKeVxeviZQ3qiyGGW/evLBNfMJQKeNaGKxGsfJ9y+YAOeSschy0RowN6WLNiOL9TCg9IXdCdxmtAg==" length="24730739" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
