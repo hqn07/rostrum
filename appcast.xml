@@ -6,16 +6,19 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.8.1</title>
-      <pubDate>Wed, 02 Dec 2026 02:21:33 +0000</pubDate>
-      <sparkle:version>18</sparkle:version>
-      <sparkle:shortVersionString>3.8.1</sparkle:shortVersionString>
+      <title>Version 3.9.0</title>
+      <pubDate>Thu, 03 Dec 2026 03:45:11 +0000</pubDate>
+      <sparkle:version>19</sparkle:version>
+      <sparkle:shortVersionString>3.9.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **The sound meter matches the iPhone app:** while you record, bars line up on one middle line and drift left into a red "now" line, so you can see the last few seconds of sound at a glance.
-- **Smoother corners:** rounded boxes and buttons use Apple's continuous corner curve, and a box inside another box has corners that follow the outer one.
+- **Progress you can read at a glance:** Study ▸ Progress opens on one line, how many topics or objectives are solid and when the next exam is, over a single list with the weakest first. Each topic is Solid, Shaky, Needs more answers, Not quizzed or Not started. Hover a row for what's behind it, and Quiz me to practice just that topic.
+- **Today puts the day first:** the day's list comes before the number tiles. Overdue work shows once, not twice. Classes that have ended fold into one line. Getting started lists only what's left.
+- **A calmer menu-bar popover:** one ⋯ menu, no Getting started card, and the first deadline in view.
+- **The Assignments badge counts overdue work only.**
+- **Editing what Ross knows** opens in a sheet the size of its content, from Ross's What I know.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.8.1/Rostrum-3.8.1.dmg" sparkle:edSignature="T2vsC1E0QVlXxH2Pkw8mJC3kpPzISQgO/yxNQ24n6uecQkjbT5OaJ78dlueivrBx0oJKeGoPg3aoDJvFfH4ZAQ==" length="24821403" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.9.0/Rostrum-3.9.0.dmg" sparkle:edSignature="SbvTseOHSVwqiaU6g1UzmytvxjbiMSAUVlY4ulerKjgemoFhjAJgJM/WvafcJx6kF40ZO7I0gw0aWO2h3L1HDA==" length="24860455" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
