@@ -6,17 +6,17 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.12.0</title>
-      <pubDate>Fri, 04 Dec 2026 02:46:08 +0000</pubDate>
-      <sparkle:version>23</sparkle:version>
-      <sparkle:shortVersionString>3.12.0</sparkle:shortVersionString>
+      <title>Version 3.13.0</title>
+      <pubDate>Fri, 04 Dec 2026 03:16:38 +0000</pubDate>
+      <sparkle:version>24</sparkle:version>
+      <sparkle:shortVersionString>3.13.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Insights, reworked:** one line at the top shows the week, what you studied and finished, your streak and your weekly goal. Use the arrows to step back through past weeks.
-- **Study time by course:** each day's bar is split into your course colours, and the By course list shows each course's icon.
-- **Study days:** a new calendar of the days you studied, darker the longer you studied, going back up to a year.
+- **Notes notebooks:** Notes opens on a cover for each course in its colour and icon, showing how many notes it holds, when one was last edited and the latest titles. The notes you edited last sit above, under Continue. Notebooks in the sidebar brings you back.
+- **Today, reworked:** one line under the greeting shows the date, what's due, cards due, time focused and your streak. Today's classes and work are laid out by time with a line at now, the head-start card has a cover in the course colour, and the next 7 days are grouped by day.
+- **Assignments, reworked:** each row shows its course icon, subtask progress, due time and points. The lists are count buttons (This week, Overdue, All, Archived). The side pane opens on a course cover with a countdown such as "Due in 7 hours".
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.12.0/Rostrum-3.12.0.dmg" sparkle:edSignature="WDn2AvjCHnNKrcKFwvJTXZKduPdHnVklqH7WYoPCDGUhn4ZMicMCVmxPtLtN1M8asC1brGOL9uxyDETZXHa/Aw==" length="26573199" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.13.0/Rostrum-3.13.0.dmg" sparkle:edSignature="ljGYt1ZbS98PhizjHXPCiFB++MsEUZ9du44eWJy+iQSrnksHaPz+JUyK2UQH4On+1isS/wYsJFCx2xZ3+GAzBA==" length="26639967" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
