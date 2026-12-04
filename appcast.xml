@@ -6,17 +6,18 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.13.0</title>
-      <pubDate>Fri, 04 Dec 2026 03:16:38 +0000</pubDate>
-      <sparkle:version>24</sparkle:version>
-      <sparkle:shortVersionString>3.13.0</sparkle:shortVersionString>
+      <title>Version 3.14.0</title>
+      <pubDate>Fri, 04 Dec 2026 16:58:47 +0000</pubDate>
+      <sparkle:version>25</sparkle:version>
+      <sparkle:shortVersionString>3.14.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Notes notebooks:** Notes opens on a cover for each course in its colour and icon, showing how many notes it holds, when one was last edited and the latest titles. The notes you edited last sit above, under Continue. Notebooks in the sidebar brings you back.
-- **Today, reworked:** one line under the greeting shows the date, what's due, cards due, time focused and your streak. Today's classes and work are laid out by time with a line at now, the head-start card has a cover in the course colour, and the next 7 days are grouped by day.
-- **Assignments, reworked:** each row shows its course icon, subtask progress, due time and points. The lists are count buttons (This week, Overdue, All, Archived). The side pane opens on a course cover with a countdown such as "Due in 7 hours".
+- **Term recap:** open a past term in Courses and click Recap. It shows that term's GPA and how it changed from the term before, your overall GPA up to then, credits and hours studied. Each course gets its final grade, hours and how many of its flashcards you remembered. Save it as a PDF, or archive the term's open assignments in one click.
+- **GPA by term:** a chart in Courses, and as an Insights widget, shows your GPA each term from oldest to now. This term is dashed and marked "so far" while its grades can still change. It appears once two terms have grades.
+- **A clean start each term:** once a new term begins, Assignments offers to archive the open work left over from the old one. It's one click, and Undo puts it back.
+- **Flashcards from past terms fold away:** their decks move into Archive · past terms, and their cards stop counting as due on Today, in Insights and in the menu bar. Open a deck to review it any time.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.13.0/Rostrum-3.13.0.dmg" sparkle:edSignature="ljGYt1ZbS98PhizjHXPCiFB++MsEUZ9du44eWJy+iQSrnksHaPz+JUyK2UQH4On+1isS/wYsJFCx2xZ3+GAzBA==" length="26639967" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.14.0/Rostrum-3.14.0.dmg" sparkle:edSignature="Oe1yPfpDXhH04mn6GD17lZnlhPh/RpYrezuv1CgVdsuWgzUm6Qc+kFt7jZ5uBvaw/enQkM45H9Ayrq+EBrc1CA==" length="26836760" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
