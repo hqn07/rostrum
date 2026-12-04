@@ -6,18 +6,16 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.10.1</title>
-      <pubDate>Fri, 04 Dec 2026 01:22:04 +0000</pubDate>
-      <sparkle:version>21</sparkle:version>
-      <sparkle:shortVersionString>3.10.1</sparkle:shortVersionString>
+      <title>Version 3.11.0</title>
+      <pubDate>Fri, 04 Dec 2026 02:23:14 +0000</pubDate>
+      <sparkle:version>22</sparkle:version>
+      <sparkle:shortVersionString>3.11.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Full-screen windows use the whole width:** Assignments, Flashcards, Snippets, Reading, Time & Focus, Citations, Word Count and Clipboard no longer leave an empty strip beside the sidebar.
-- **Today closes its gaps:** widgets stack under whatever is shortest beside them, so the number tiles and Week load sit right under the head start.
-- **Courses** gives a wide table's extra room to Next due, so assignment names aren't cut short.
-- **Notes** no longer shows a note's title twice when the note starts with its own heading.
+- **Courses as cover cards:** each course this term (and next) is a card with a cover in its colour, an icon for its subject and your grade, then its code, class times and what's due next. A Cards | List switch in the header brings back the table.
+- **Course icons:** Rostrum picks one from the course code or name (an atom for physics, ƒ(x) for calculus, a book for writing). Change it under Icon in the course editor.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.10.1/Rostrum-3.10.1.dmg" sparkle:edSignature="8bUCBcT4sqAOwizsb06IB9rAa/kPn78vara8WXl1VYrChKUYQrveZh+65ytwnYrdR7/5qj4YJHMMsHk5L1/PBQ==" length="26479353" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.11.0/Rostrum-3.11.0.dmg" sparkle:edSignature="DKloy0A8RvgYK8QHCsJK1ozdsfMdrae5lppw5PERXRr66uSODRnLH940igaiFi/uQb3Eo8GNGSarjNwmL+d2Ag==" length="26487584" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
