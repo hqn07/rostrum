@@ -6,18 +6,15 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.14.0</title>
-      <pubDate>Fri, 04 Dec 2026 16:58:47 +0000</pubDate>
-      <sparkle:version>25</sparkle:version>
-      <sparkle:shortVersionString>3.14.0</sparkle:shortVersionString>
+      <title>Version 3.14.1</title>
+      <pubDate>Fri, 04 Dec 2026 17:17:18 +0000</pubDate>
+      <sparkle:version>26</sparkle:version>
+      <sparkle:shortVersionString>3.14.1</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Term recap:** open a past term in Courses and click Recap. It shows that term's GPA and how it changed from the term before, your overall GPA up to then, credits and hours studied. Each course gets its final grade, hours and how many of its flashcards you remembered. Save it as a PDF, or archive the term's open assignments in one click.
-- **GPA by term:** a chart in Courses, and as an Insights widget, shows your GPA each term from oldest to now. This term is dashed and marked "so far" while its grades can still change. It appears once two terms have grades.
-- **A clean start each term:** once a new term begins, Assignments offers to archive the open work left over from the old one. It's one click, and Undo puts it back.
-- **Flashcards from past terms fold away:** their decks move into Archive · past terms, and their cards stop counting as due on Today, in Insights and in the menu bar. Open a deck to review it any time.
+- **iPhone due count matches the Mac:** cards in past terms' decks no longer count as due on the iPhone's Today and Cards ▸ All due. Open the deck to review them any time. Needs the iPhone app's next TestFlight build too.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.14.0/Rostrum-3.14.0.dmg" sparkle:edSignature="Oe1yPfpDXhH04mn6GD17lZnlhPh/RpYrezuv1CgVdsuWgzUm6Qc+kFt7jZ5uBvaw/enQkM45H9Ayrq+EBrc1CA==" length="26836760" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.14.1/Rostrum-3.14.1.dmg" sparkle:edSignature="7PgXXl6zZ8QIbh4iXlq1bn2ts1BkrnecfjK+xPquiRqFP+1E5r/czXrQwe44bcj5ZZ7lpfiGN/EtaLEyNWHLBQ==" length="26838712" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
