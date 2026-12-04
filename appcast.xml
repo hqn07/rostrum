@@ -6,19 +6,24 @@
     <description>Rostrum updates</description>
     <language>en</language>
     <item>
-      <title>Version 3.9.0</title>
-      <pubDate>Thu, 03 Dec 2026 03:45:11 +0000</pubDate>
-      <sparkle:version>19</sparkle:version>
-      <sparkle:shortVersionString>3.9.0</sparkle:shortVersionString>
+      <title>Version 3.10.0</title>
+      <pubDate>Fri, 04 Dec 2026 01:00:17 +0000</pubDate>
+      <sparkle:version>20</sparkle:version>
+      <sparkle:shortVersionString>3.10.0</sparkle:shortVersionString>
       <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
       <description sparkle:format="markdown"><![CDATA[
-- **Progress you can read at a glance:** Study ▸ Progress opens on one line, how many topics or objectives are solid and when the next exam is, over a single list with the weakest first. Each topic is Solid, Shaky, Needs more answers, Not quizzed or Not started. Hover a row for what's behind it, and Quiz me to practice just that topic.
-- **Today puts the day first:** the day's list comes before the number tiles. Overdue work shows once, not twice. Classes that have ended fold into one line. Getting started lists only what's left.
-- **A calmer menu-bar popover:** one ⋯ menu, no Getting started card, and the first deadline in view.
-- **The Assignments badge counts overdue work only.**
-- **Editing what Ross knows** opens in a sheet the size of its content, from Ross's What I know.
+- **Every screen, redesigned for wide windows:** lists turn into one-line rows, with the thing you picked shown beside the list rather than in a new screen. Assignments, Notes, Flashcards, Snippets, Clipboard, Citations, Library and Courses all work this way. Narrow windows stack the same parts.
+- **Calendar has a month view** with the chosen day beside it. Schedule keeps the week.
+- **The Board** groups cards under Overdue, This week and Later, and Done by when it was finished.
+- **A course page** shows its work on the left and its facts (instructor, room, grade, study time, syllabus) in a column on the right.
+- **The assignment editor** has Save at the top, Status as a switch and the due date with how far off it is. Esc discards.
+- **Reading** is a shelf of covers, and the reader has highlight colours, notes, find, zoom and contents.
+- **Math, Convert, Insights, Time & Focus, Word Count and Voice Note** put their controls in a column beside the result.
+- **Settings** groups Startup, Window and Today under App, and shows only icons in a narrow window.
+- **The menu-bar popover** fits on one screen: quick add, overdue, the head start, Today and Next 7 days, with your counts and Plan my day at the bottom.
+- **Sets of 3:** a practice exam made from a past one can be sets instead of a timed exam. Each problem type comes as three problems: a, which you learn on with hints and Ask Ross, then b and c, which you solve alone (c has one small twist). No timer, and the score counts only b and c. Pick Timed exam or Sets of 3 on the Practice exam card; Rostrum remembers it per course.
 ]]></description>
-      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.9.0/Rostrum-3.9.0.dmg" sparkle:edSignature="SbvTseOHSVwqiaU6g1UzmytvxjbiMSAUVlY4ulerKjgemoFhjAJgJM/WvafcJx6kF40ZO7I0gw0aWO2h3L1HDA==" length="24860455" type="application/octet-stream"/>
+      <enclosure url="https://github.com/hqn07/rostrum/releases/download/v3.10.0/Rostrum-3.10.0.dmg" sparkle:edSignature="f6lKj2owuFszlk/g0Aar7qiWyvc9URAV0LCIiTqW0QDyGxgGULvPK9S3WilbmKMGnIK3uYA3qYvqN25CU8AFAw==" length="26478197" type="application/octet-stream"/>
     </item>
   </channel>
 </rss>
